@@ -1,0 +1,1 @@
+﻿CREATE DATABASE IF NOT EXISTS tickets_db; USE tickets_db; CREATE TABLE IF NOT EXISTS tickets (id INT AUTO_INCREMENT PRIMARY KEY, user_name VARCHAR(255), event VARCHAR(255), seat_no VARCHAR(50)); INSERT INTO tickets (user_name, event, seat_no) VALUES ('Hamid Saleem', 'MAD Review', 'Row A');
